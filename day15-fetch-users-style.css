@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: aqua;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+#message {
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+#usersContainer {
+  display: grid;
+  gap: 15px;
+}
+
+#usersContainer div {
+  border: 3px solid black;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
